@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f3"><title>EcoPlan AI | Campus sustainability planner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#dashboard" aria-label="EcoPlan AI dashboard"><span class="brand-mark">✳</span><span>EcoPlan <b>AI</b><small>CAMPUS SUSTAINABILITY</small></span></a>
+    <div class="nav-label">WORKSPACE</div>
+    <nav aria-label="Main navigation" id="nav"></nav>
+    <div class="sidebar-bottom"><div class="sidebar-card"><div class="side-leaf">✳</div><strong>Small steps, big impact.</strong><p>Every action is a step towards a more sustainable campus.</p><a href="#responsible">Our approach <span>↗</span></a></div><div class="side-footer"><span class="avatar">EP</span><span><strong>Campus workspace</strong><small>Local demo project</small></span><span class="side-dots">•••</span></div></div>
+  </aside>
+  <div class="main-wrap"><header class="topbar"><button class="mobile-menu icon-button" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">☰</button><div class="breadcrumb"><span>Workspace</span><span class="slash">/</span><strong id="breadcrumb">Dashboard</strong></div><div class="top-right"><span class="local-indicator"><i></i> Local workspace</span><button class="reset-link" id="reset-demo">Reset demo data</button><span class="top-avatar">EP</span></div></header>
+    <div id="storage-warning" class="storage-warning" role="alert" hidden>Changes could not be saved to browser storage. They may be lost on refresh; check your storage settings.</div>
+    <main id="app" tabindex="-1"></main>
+    <footer>Made for a more mindful campus <span>✳</span> <span>Decision support, not verified environmental measurement.</span></footer>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="task-dialog"><form id="task-form"><div class="dialog-head"><div><span class="eyebrow">YOUR ACTION PLAN</span><h2 id="dialog-title">Add a task</h2></div><button type="button" class="icon-button" id="close-dialog" aria-label="Close">×</button></div><label>Task name<input id="task-name" required maxlength="120" placeholder="e.g. Set up recycling stations"></label><div class="form-grid"><label>Category<select id="task-category"></select></label><label>Priority<select id="task-priority"><option>Low</option><option selected>Medium</option><option>High</option></select></label><label>Deadline<input id="task-deadline" type="date" required></label><label>Status<select id="task-status"><option value="pending">Pending</option><option value="completed">Completed</option></select></label></div><div class="dialog-actions"><button type="button" class="btn btn-outline" id="cancel-dialog">Cancel</button><button class="btn btn-primary" type="submit">Save task <span>↗</span></button></div></form></dialog>
+<script src="app.js" defer></script>
+</body></html>
