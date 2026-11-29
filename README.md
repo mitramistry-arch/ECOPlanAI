@@ -25,6 +25,7 @@ ECOPlanAI/
 ├── README.md         # Setup, architecture, responsible AI and demo guide
 ├── AUDIT.md          # Evidence-based functional and security audit
 ├── tests/audit.cjs   # Optional browser regression suite
+├── docs/screenshots/ # Captures of the running application
 └── .gitignore
 ```
 
@@ -112,6 +113,31 @@ Actual Gemini responses vary; the following are examples of the **implemented ru
 - **Ethics:** No fabricated measurements or emissions factors. Hypothetical figures and demo data are distinguished from entered readings. A target is not a claim of impact.
 - **Human oversight:** Users review AI and rule-based outputs for correctness, cost, safety, feasibility, accessibility and local collection practices before acting. This tool does not replace an environmental audit.
 
+## Screenshot gallery
+
+These are actual desktop captures of the running application using its illustrative demo workspace. The assistant capture shows the **rule-based fallback**, not a live Gemini response. Resource values and targets are demo figures, not measured environmental savings. In the resource image, the entry form contains an unsaved copy of the labelled current demo period so that all four example inputs are visible.
+
+### Dashboard
+![Dashboard with demo metrics, weekly chart, and recent activity](docs/screenshots/01-dashboard.png)
+
+### Task planner
+![Demo tasks with categories, priorities, and completion status](docs/screenshots/02-task-planner.png)
+
+### AI assistant
+![Assistant question and clearly labelled rule-based suggestions](docs/screenshots/03-ai-assistant.png)
+
+### Sustainability recommendations
+![Paper-reduction recommendations and explanations](docs/screenshots/04-sustainability-recommendations.png)
+
+### Resource calculator
+![Demo resource entries, period comparison, and target formulas](docs/screenshots/05-resource-calculator.png)
+
+### Action tracker
+![Category-wise task completion progress](docs/screenshots/06-action-tracker.png)
+
+### Responsible AI
+![Responsible AI principles including transparency, privacy, and human oversight](docs/screenshots/07-responsible-ai.png)
+
 ## Screenshots to capture yourself
 
 1. Dashboard with the demo-data label, score, chart and recent activity.
@@ -122,7 +148,7 @@ Actual Gemini responses vary; the following are examples of the **implemented ru
 6. Resource calculator showing labelled demo periods, comparison and target formulas.
 7. Action tracker category progress and the Responsible AI principles.
 
-Capture these from your own running app; no screenshots or user results are fabricated in this repository.
+You can also capture your own screenshots from the running app to show your particular workflow or presentation scenario.
 
 ## Three-minute demonstration script
 
